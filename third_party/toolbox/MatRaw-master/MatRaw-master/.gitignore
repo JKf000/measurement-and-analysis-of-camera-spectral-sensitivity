@@ -1,0 +1,8 @@
+*~
+*.log
+*.bak
+*.exe
+.idea/
+tmp/
+/sample_raw_files/*
+!/sample_raw_files/README
